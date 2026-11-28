@@ -23,6 +23,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
           <Link href="/contact" className="transition hover:text-cyan-400">
             {t.nav.contact}
           </Link>
+          <Link href="/privacy" className="transition hover:text-cyan-400">{lang === "kz" ? "Құпиялылық саясаты" : "Политика конфиденциальности"}</Link><a href="https://wa.me/77000338978" target="_blank" rel="noopener noreferrer" className="transition hover:text-cyan-400">WhatsApp</a>
         </div>
       </div>
     </footer>

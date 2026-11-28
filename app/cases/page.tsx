@@ -34,6 +34,7 @@ export default function CasesPage() {
     <div className="min-h-screen bg-[#090D18] text-white">
       <SiteHeader lang={lang} onLangChange={setLang} />
       <main className="mx-auto max-w-5xl px-4 py-12">
+<p className="mb-6 rounded-xl border border-amber-500/30 bg-amber-500/10 p-4 text-sm text-amber-200">{lang === "kz" ? "Демонстрациялық үлгілер: танымал тауарлар бойынша оқу мысалдары, клиент тапсырыстары емес. Студияның аталған брендтермен байланысы жоқ, олардың атаулары тек мысал ретінде қолданылады." : "Демонстрационные образцы на популярных товарах: это учебные примеры, а не заказы клиентов. Студия не связана с упомянутыми брендами, их названия используются только как иллюстрация."}</p>
         <div className="mb-10 space-y-2">
           <div className="text-xs font-semibold uppercase tracking-widest text-cyan-400">{cp.eyebrow}</div>
           <h1 className="text-3xl font-bold text-white">{cp.title}</h1>
